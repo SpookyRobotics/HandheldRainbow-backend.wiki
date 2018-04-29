@@ -1,4 +1,5 @@
-Installation Procedures are as follow:
+Installation Procedures are automated only for the raspberry pi.
+
 1. Clone the Repo
 2. Run install.sh
 
